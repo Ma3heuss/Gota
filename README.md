@@ -1,7 +1,6 @@
 # Gota
 
-> **Etapa 3 (E31):** troque este parágrafo por duas ou três frases suas: o que o app mostra
-> e o que a pessoa consegue fazer nele.
+Aplicativo de controle diário do consumo de água, com três opções de registro (200 ml, 300 ml e 500 ml). Cada registro atualiza o progresso da meta diária e adiciona o copo a uma lista de consumo.
 
 ## Como rodar
 
@@ -15,15 +14,15 @@ O celular e o computador precisam estar no mesmo Wi-Fi. Se a rede não deixar, u
 
 ## Prints
 
-> **Etapa 3 (E31):** tire dois prints do app no celular, um com a lista vazia e um com três
-> copos registrados. Salve no computador como `docs/vazio.png` e `docs/com-registros.png`
-> e troque este parágrafo por estas duas linhas:
-> `![Gota com a lista vazia](docs/vazio.png)`
-> `![Gota com três copos registrados](docs/com-registros.png)`
+
+![Gota com a lista vazia](docs/gota1.jpeg)
+![Gota com três copos registrados](docs/gota2.jpeg)
 
 ## Feito por
 
-> **Etapa 3 (E31):** o seu nome e o link do seu GitHub.
+Matheus Moreira
+
+https://github.com/Ma3heuss/Gota
 
 ---
 
